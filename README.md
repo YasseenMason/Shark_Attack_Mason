@@ -8,6 +8,8 @@ The main objective is to investigate data quality issues before conducting furth
 
 The project uses a Jupyter Notebook to document the data cleaning process and exploratory analysis step by step.
 
+https://canva.link/2w9u2p9vp63vr6o
+
 ## 2. Objectives
 
 The main objectives are to:
